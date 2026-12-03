@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="375" height="36" viewBox="0 0 375 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Motif/Hill edge 375" clip-path="url(#clip0_0_307)">
+<path id="Back" d="M375 0H0V36H375V0Z" fill="white"/>
+<path id="Hill" d="M0 26C40 8 90 6 132 20C172 32 214 34 254 20C294 6 334 6 375 16V36H0V26Z" fill="#FFF6DF"/>
+</g>
+<defs>
+<clipPath id="clip0_0_307">
+<rect width="375" height="36" fill="white"/>
+</clipPath>
+</defs>
+</svg>
